@@ -16,3 +16,10 @@ Represents, how sensitive microphone volume capturing will be.
 
 ## Sound alert
 ![Sound alert image](https://github.com/YSXrus/Scream-Control/blob/master/wiki/03sound.jpg)
+
+With this you can enable sound alert and adjust volumes of alert. System volume changes volume in windows mixer and can't be changed through it, only in application. Задежка определяет, через какое время сработает предупреждение после превышения границы громкости.
+
+## Message alert
+![Message alert image](https://github.com/YSXrus/Scream-Control/blob/master/wiki/04message.jpg)
+
+Shows alert message after delay. Delay works same way as sound alert.
