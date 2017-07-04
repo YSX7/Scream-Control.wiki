@@ -5,7 +5,7 @@ If you don't see anything in volume bar, try to increase Mic Boost setting.
 ![Volume bar image](https://github.com/YSXrus/Scream-Control/blob/master/wiki/05volumebar.jpg)
 
 ## Stealth mode
-![Stealth image]()
+![Stealth image](https://github.com/YSXrus/Scream-Control/blob/master/wiki/01stealth.jpg)
 
 If enabled, at startup app will be launched with hidden window. To show again, press **Ctrl + Alt + S**.
 
