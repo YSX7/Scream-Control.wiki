@@ -11,7 +11,7 @@ That's it! At first launch client added to autorun, so everytime PC boot up - Sc
 If you have another PC on same local network, you can change Client settings with _ScreamControl Controller_.
 
 ## Learn more
-About [Properties]() that you can adjust, [Controller and Client]() features.
+About [Properties]() that you can adjust, [Controller and Client features](https://github.com/YSXrus/Scream-Control/wiki/Features).
 
 ### Warning
 _This wiki was google translated to english, so if you find any typos or errors - feel free to pull request or point me to that._
