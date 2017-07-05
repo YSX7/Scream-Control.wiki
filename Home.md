@@ -6,12 +6,9 @@
 2. Extract _ScreamControl Client_ folder somewhere on target's PC that need to be shut (strongly advised rename it first).
 3. Launch _ScreamControl.Client.exe_, activate **Stealth Mode** and press **Ctrl + Alt + S** to hide window.
 
-That's it! At first launch client added to autorun, so everytime PC boot up - ScreamControl Client will launch too.
+That's it! At first launch client added to autorun, so everytime PC boot up - ScreamControl Client will launch too. And after each exit it will check, if autorun enabled and reenabling it if it don't.
 
-If you have another PC on same local network, you can change Client settings with _ScreamControl Controller_.
-
-## Learn more
-About [Properties]() that you can adjust, [Controller and Client features](https://github.com/YSXrus/Scream-Control/wiki/Features).
+If you have another PC on same local network, you can change Client settings with _ScreamControl Controller_. Just launch it, wait for connect and you ready to go.
 
 ### Warning
 _This wiki was google translated to english, so if you find any typos or errors - feel free to pull request or point me to that._
